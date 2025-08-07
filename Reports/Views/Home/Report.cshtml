@@ -1,0 +1,11 @@
+﻿@using Reports.Reports
+@{
+    ViewData["Title"] = "Document Viewer";
+}
+<h1>@ViewData["Title"]</h1>
+
+<link rel="stylesheet" href="~/css/viewer.part.bundle.css" />
+<script src="~/js/viewer.part.bundle.js"></script>
+
+@model Reports.Reports.TestReport
+@Html.DevExpress().WebDocumentViewer("DocumentViewer").Height("1000px").Bind(Model)
